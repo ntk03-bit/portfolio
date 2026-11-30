@@ -54,19 +54,13 @@ a {
     /* 最大幅1100px */
     max-width: 1100px;
     margin: 0 auto;
-}
-
-/* モバイル版 */
-@media (max-width: 600px) {
-    .wrapper {
-        padding: 0 4%;
-    }
+    padding: 0 40px;
 }
 
 /* ----- ヘッダー ----- */
 h1 {
     letter-spacing: 0.16rem;
-    padding: 3vh 5vh;
+    padding: 24px 0;
 }
 
 h1 a {
@@ -83,8 +77,12 @@ h1 a {
 
 @media (max-width: 600px) {
     .page-header {
-        flex-direction: column;
         align-items: center;
+    }
+
+    h1 {
+        font-size: 1.35rem;
+        padding: 20px 64px 20px 0;
     }
 }
 
@@ -179,7 +177,8 @@ html.open {
 #navbtn {
     position: fixed;
     top: 40px;
-    right: 40px;
+    /* 1100px枠の右端と余白40pxに揃える */
+    right: max(calc(1rem + 40px), calc(50% - 550px + 40px));
     padding: 0;
     outline: none;
     border: 1px solid var(--color-moss);
@@ -195,13 +194,6 @@ html.open {
     align-items: center;
     z-index: 100;
     transition: background-color 0.3s ease, border-color 0.3s ease;
-}
-
-@media (max-width: 600px) {
-    #navbtn {
-        top: 20px;
-        right: 20px;
-    }
 }
 
 #navbtn::before,
@@ -262,7 +254,7 @@ html.open {
     font-weight: 700;
     text-transform: uppercase;
     font-style: normal;
-    margin: 40px 0;
+    margin-bottom: 1.5rem;
     text-align: center;
 }
 
@@ -279,7 +271,7 @@ html.open {
     border: 1px solid #f0eae1;
     padding: 30px;
     max-width: 800px;
-    margin: auto;
+    margin: 0 auto 1.5rem;
 }
 
 @media (max-width: 600px) {
@@ -363,7 +355,7 @@ html.open {
     border: 1px solid #f0eae1;
     padding: 30px;
     max-width: 800px;
-    margin: auto;
+    margin: 0 auto 1.5rem;
 }
 
 @media (max-width: 600px) {
@@ -390,6 +382,18 @@ html.open {
 
 .important-card {
     text-align: center;
+}
+
+.training-list {
+    max-width: 18rem;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.important-list {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
 }
 
 /* ----- フッター ----- */
