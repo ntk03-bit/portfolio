@@ -307,7 +307,7 @@ html.open {
 
 .two-column-image img {
     width: 100%;
-    max-width: 200px;
+    max-width: 300px;
     height: auto;
     display: block;
     margin: 0 auto;
@@ -348,26 +348,56 @@ html.open {
     background: var(--color-olive);
 }
 
-.works-text {
-    margin-top: 1.5rem;
-}
-
 @media (max-width: 600px) {
     .works-text p {
         font-size: 0.75rem;
     }
 }
 
-.works-link {
-    display: inline-block;
-    width: 85%;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+.profile-card.works {
+    display: flex;
+    flex-direction: column;
 }
 
-.works-link img {
+.works-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 1.5rem;
+}
+
+.works-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 16px;
+    border: 1px solid #f0eae1;
+    border-radius: 6px;
+    box-shadow: 0 5px 40px rgba(68, 51, 34, 0.08);
+    width: 350px;
+    max-width: 100%;
+}
+
+.works-card img {
     display: block;
-    width: 100%;
+    width: 90%;
     height: auto;
+}
+
+.works-link-box {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.works-link {
+    display: inline-block;
+    color: var(--color-moss);
+    font-weight: 700;
+    transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
 .works-link:hover {
